@@ -60,11 +60,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) — the app is ready to use.
-
-### Quick Demo
-
-Navigate to [http://localhost:3000/input?demo=true](http://localhost:3000/input?demo=true) to auto-load sample resume and JD data.
+Open [Resume-Shapeshifter](https://resume-shapeshifter-mauve.vercel.app/) — the app is ready to use.
 
 ---
 
