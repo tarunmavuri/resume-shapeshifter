@@ -1,0 +1,34 @@
+Senior Data Engineer – Acme Analytics
+San Francisco, CA (Hybrid) | Full-Time
+
+About the Role
+We are looking for a Senior Data Engineer to join our growing data platform team.
+You will design and own the infrastructure that powers real-time and batch analytics
+across the company.
+
+Responsibilities
+- Design and build scalable real-time and batch data pipelines using Spark and Kafka
+- Lead architecture decisions for the data platform
+- Mentor junior engineers on best practices and coding standards
+- Optimise existing pipelines for cost and performance
+- Collaborate with data scientists and analytics engineers
+
+Required Qualifications
+- 5+ years of data engineering experience
+- Expert-level Python and Apache Spark knowledge
+- Experience with streaming systems such as Apache Kafka or Amazon Kinesis
+- Strong SQL fundamentals and experience with cloud data warehouses (Redshift, BigQuery, Snowflake)
+
+Preferred Qualifications
+- Experience with dbt for data transformation
+- Familiarity with Kubernetes for container orchestration
+- Terraform for infrastructure-as-code
+- Airflow or similar orchestration tools
+
+Technologies We Use
+Kafka, Apache Spark, Python, dbt, Airflow, Kubernetes, Terraform, AWS (Redshift, S3, Glue), PostgreSQL
+
+What We Offer
+- Competitive salary and equity
+- Flexible remote work
+- Learning and development budget

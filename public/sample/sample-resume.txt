@@ -1,0 +1,35 @@
+Alex Rivera
+alex.rivera@email.com | +1 (555) 012-3456 | San Francisco, CA
+linkedin.com/in/alexrivera | github.com/alexrivera
+
+SUMMARY
+Data engineer with 4 years of experience building robust ETL pipelines and cloud data platforms. Proficient in Python, SQL, and cloud services.
+
+SKILLS
+Python, SQL, AWS, Apache Spark, Airflow, PostgreSQL, Docker, dbt, Git, Terraform (beginner)
+
+EXPERIENCE
+
+Data Engineer | DataCorp Inc. | June 2021 – Present
+- Built ETL pipelines that processed 5M+ daily records using Python and Apache Spark.
+- Worked with the data team to migrate on-premise databases to AWS Redshift.
+- Assisted in setting up Airflow DAGs for workflow orchestration across 12 pipelines.
+- Maintained data quality checks using dbt models and wrote unit tests.
+
+Junior Data Analyst | StartupXYZ | July 2019 – May 2021
+- Created SQL queries and dashboards in Metabase to support business decisions.
+- Helped automate weekly reporting using Python scripts, saving 5 hours/week.
+
+PROJECTS
+Open Source Data Pipeline (GitHub)
+A lightweight ETL framework built with Python.
+- Built modular pipeline stages with pluggable source and destination connectors.
+- Used pytest for 80% test coverage.
+Technologies: Python, PostgreSQL, Docker
+
+EDUCATION
+University of California, Berkeley
+B.S. Computer Science | May 2019
+
+CERTIFICATIONS
+AWS Certified Data Analytics – Specialty
