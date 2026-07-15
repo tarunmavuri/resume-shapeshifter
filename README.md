@@ -68,21 +68,6 @@ Navigate to [http://localhost:3000/input?demo=true](http://localhost:3000/input?
 
 ---
 
-## 🌐 Deploy to Vercel
-
-The fastest way to deploy:
-
-1. Push your code to GitHub
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repo
-3. Set the **Root Directory** to `resume-shapeshifter`
-4. Add the environment variable:
-   - `GROQ_API_KEY` = your Groq API key
-5. Deploy!
-
-> **Note:** SQLite persistence (`better-sqlite3`) is not available on Vercel's serverless functions. The app gracefully falls back to in-memory mode — all features work perfectly, but tailoring run history is not persisted across requests.
-
----
-
 ## 📁 Project Structure
 
 ```
