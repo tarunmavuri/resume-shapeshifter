@@ -99,9 +99,7 @@ resume-shapeshifter/
 | Variable | Required | Description |
 |---|---|---|
 | `GROQ_API_KEY` | ✅ | Your Groq API key for LLM inference |
-| `DATABASE_URL` | ❌ | SQLite file path (default: `./dev.db`). Not used on Vercel. |
 
----
 
 ## 📄 Architecture
 
